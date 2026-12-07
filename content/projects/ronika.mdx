@@ -1,0 +1,66 @@
+---
+title: Ronika Palace
+summary: A production real-estate platform for the Ronika Palace residential project, built end to end with Django, Next.js, and a fully typed API.
+image: /images/projects/ronika.png
+author: 'Seyed Keyvan Hosseini'
+publishedAt: '2026-09-01'
+---
+
+Ronika Palace is a residential real-estate project in Iran, and I designed and
+implemented its entire platform end to end — the Django backend, the admin
+experience for the sales team, and the public Next.js site.
+
+You can see the live project [here](https://ronikacity.com/).
+
+**Role:** Full-stack Engineer · **Period:** Sep 2026 — Oct 2026
+
+## Features I Built
+
+- **Project detail pages and a project list** with shareable, URL-driven
+  filtering using `nuqs`.
+- **A dynamic About-us page rendered on the server**, so the content stays
+  editable without shipping a static build.
+- **CRM synchronization**, keeping project data consistent between the public
+  site and the sales pipeline.
+- **Redis caching with Django signals**, so cached data is invalidated
+  automatically whenever something changes.
+- **A typed API boundary** generated from Swagger with
+  `swagger-typescript-api`.
+- **Business-logic tests** on the backend to protect the rules that matter.
+
+## Tech Stack
+
+- **Django + Django REST Framework** — I needed a backend that could ship
+  quickly and hand the sales team a usable admin panel. Django's admin means
+  people can manage content without needing a PhD to operate it.
+- **Redis + Django signals** — reads are cached, and signals invalidate the
+  relevant entries on writes, so the site stays fast without serving stale
+  data.
+- **Swagger + swagger-typescript-api** — one source of truth for the API. The
+  generated client keeps the frontend data shape and the backend data shape
+  from drifting apart.
+- **Django Silk** — request profiling while building and testing the API.
+- **Next.js + TypeScript + Tailwind CSS** — server-side rendering where it
+  matters and a typed frontend.
+- **shadcn/ui** — the components were close to the designs and easy to extend,
+  which also made them a good fit for an AI-assisted workflow.
+- **Zod + React Hook Form** — solid validation on the client before anything
+  reaches the backend.
+- **TanStack Query** — identical API calls are cached and reused instead of
+  refetched.
+- **nuqs** — filter state lives in the URL, so list views are shareable and
+  survive refreshes.
+
+## What I Learned
+
+The biggest lesson was how to work with AI efficiently: not accepting its
+output blindly, not retreating to debug everything alone, but staying in
+control — directing, reviewing, and correcting it. I also learned what it takes
+to deploy and maintain a full-stack application on a VPS.
+
+## Conclusion
+
+Ronika Palace took the platform from an empty repository to a live product with
+a backend the sales team can run and a frontend that stays in sync with it. The
+source code is private; the live site is available at
+[https://ronikacity.com/](https://ronikacity.com/).

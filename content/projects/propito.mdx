@@ -1,0 +1,78 @@
+---
+title: Propito AI
+summary: Frontend engineering across a real-estate marketplace's client app, admin panel, agency tools, and email management system.
+image: /images/projects/propito.png
+author: 'Seyed Keyvan Hosseini'
+publishedAt: '2025-12-01'
+---
+
+Propito AI is a real-estate marketplace that connects property seekers and
+investors with residential assets, powered by an AI-driven recommendation
+engine. I worked as a Frontend Engineer across several of its products: the
+client-facing app, the admin panel, the agency tools, and a shared email
+management app.
+
+You can see the live product [here](https://propito.ai/).
+
+**Role:** Frontend Engineer · **Period:** Dec 2025 — Sep 2026
+
+## Features I Built
+
+- **Agency page and agency panel** for agencies to manage their presence and
+  listings.
+- **Admin panel** for internal operations.
+- **B2B page** for business customers.
+- **Project page**, plus refactors of the project and property pages.
+- **Maintenance of the chat page**, the streaming AI chat experience.
+- **Login and signup** maintenance.
+- **URL-driven filtering** with `nuqs`, so filtered views are shareable.
+
+## Tech Stack
+
+- **Next.js** for the client-facing app — server-side rendering and a better
+  SEO story were requirements.
+- **Untitled UI** — so we spent our time building features instead of
+  rebuilding primitives.
+- **Vite + React** for the admin panel — it did not need the full Next.js
+  package.
+- **Zod + React Hook Form** — consistent, reliable form validation.
+- **Swagger + swagger-typescript-api** — generated types kept the frontend and
+  backend contracts in sync.
+- **Zustand + React Context** — state management chosen per scenario rather
+  than forcing one tool everywhere.
+- **TanStack Query** — the same API call does not have to go through the
+  network twice.
+
+## Engineering and Quality Work
+
+- Cut mobile LCP on listing, agent, and B2B pages from ~2.8s to ~2.0s (CrUX
+  p75) through above-the-fold SSR, asset preloading, and deferred third-party
+  scripts.
+- Built agent, agency, and B2B dashboards with role-based access control
+  (RBAC), optimistic updates, and URL-driven state.
+- Added Playwright end-to-end tests for critical flows — sign-up, search,
+  chat, and listing — running on every merge request.
+- Instrumented around 20 telemetry events in PostHog and added Sentry with
+  source maps and release tracking.
+- Co-authored frontend standards with the Chapter Lead, including a strict
+  TypeScript/ESLint config, merge request template, and review checklist
+  enforced in CI.
+- Wrote the team's AI-assisted workflow: an `AGENTS.md` encoding our
+  architecture and component conventions, Figma MCP for design-to-code, and
+  CodeRabbit as a required check. AI-generated code passes the same lint,
+  type, and Playwright gates as everything else.
+
+## What I Learned
+
+I learned to be responsible for my own mistakes, and to communicate early so I
+don't burn myself out by trying to carry everything alone. I also learned what
+a scalable frontend actually looks like, and how to reuse components across
+projects — here, across the email management app, the admin panel, and the
+client-facing app.
+
+## Conclusion
+
+Propito was where I grew from building screens into owning a production
+surface area across multiple apps. Working inside a real team taught me as much
+about communication and ownership as it did about architecture. The source code
+is private; the live product is at [https://propito.ai/](https://propito.ai/).

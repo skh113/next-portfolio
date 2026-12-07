@@ -46,7 +46,7 @@ export default function Header() {
             <ThemeToggle />
           </div>
 
-          <Separator orientation='vertical' className='mr-2 h-6 md:hidden' />
+          <Separator orientation='vertical' className='mr-2 ml-1 h-6 md:hidden' />
 
           <HeaderMenuButton
             isOpen={isMenuOpen}

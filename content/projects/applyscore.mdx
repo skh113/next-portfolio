@@ -1,0 +1,63 @@
+---
+title: ApplyScore
+summary: Frontend work on a study-abroad platform spanning a global Next.js app, a Persian platform, an apply panel, and Jitsi-powered meetings.
+image: /images/projects/applyscore.png
+author: 'Seyed Keyvan Hosseini'
+publishedAt: '2023-10-01'
+---
+
+ApplyScore is an EdTech startup that helps international students find and
+apply to study programs abroad, using a dedicated AI model to match students
+with suitable programs. The product family included four projects: SanaGiti
+(the Persian platform), ApplyScore (the global platform), the apply panel, and
+a Jitsi-based meeting platform.
+
+You can see the live product [here](https://applyscore.net/).
+
+**Role:** Frontend Developer · **Period:** Oct 2023 — Dec 2025
+
+## Features I Built
+
+- **The apply panel**, where students manage their applications.
+- **The referral page**, built with React Hook Form and Zod validation,
+  including API integration and error and empty states.
+- **Refactors of the consultant page, university page, and study-field page**.
+- **A significant amount of business logic**, and the ongoing maintenance that
+  comes with it.
+
+## Tech Stack
+
+The stack here was already in place: **MUI**, **SCSS**, **Axios**, and
+**Redux**. I wasn't in charge of those decisions — I worked within them and
+learned their tradeoffs. For the global platform, **Next.js** provided
+server-side rendering and SEO. **next-intl** handled two locales, including
+RTL, dates, and currency. **Jitsi** powered the meeting platform.
+
+## Engineering Work
+
+- Rebuilt roughly 10 core flows — referral, application eligibility,
+  university portal, and signup — mobile-first.
+- Owned the student referral flow end to end: React Hook Form and Zod
+  validation, API integration, and error and empty states; implemented i18n
+  for two locales with `next-intl`, including RTL, dates, and currency.
+- Fixed SSR metadata, canonicals, sitemap, and JSON-LD schema across ~800
+  public pages, growing indexed pages from ~200 to ~600.
+- Cut initial JavaScript from 659 KB to 424 KB (−36%) with dynamic imports for
+  heavy components and by removing four unused dependencies, bringing LCP from
+  ~5.2s to ~3.0s.
+- Used v0 to prototype component layouts and Copilot for boilerplate, while
+  keeping state design, API integration, and routing hand-written and
+  reviewing all generated code in PR.
+
+## What I Learned
+
+I learned to make decisions and take responsibility for the outcome, and to
+work hard without burning myself out. Writing and then maintaining a lot of
+business logic taught me how much discipline long-lived code actually demands.
+
+## Conclusion
+
+ApplyScore was where I learned to operate inside an established codebase, ship
+across multiple products, and treat performance and SEO as product features.
+The source code is private; the live product is at
+[https://applyscore.net/](https://applyscore.net/).
