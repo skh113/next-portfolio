@@ -10,9 +10,10 @@ import { cn } from '@/lib/utils';
 
 const headerItems: { link: string; label: string }[] = [
   { link: '/posts', label: 'Posts' },
+  { link: '/daily', label: 'Daily' },
   { link: '/projects', label: 'Projects' },
   { link: '/contact', label: 'Contact' }
-];
+] as const;
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

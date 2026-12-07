@@ -11,12 +11,14 @@ export type ContentMetadata = {
   title?: string;
   summary?: string;
   image?: string;
+  icon?: string;
+  pinned?: boolean;
   author?: string;
   publishedAt?: string;
   slug: string;
 };
 
-type AvailableDirectories = 'projects' | 'posts';
+type AvailableDirectories = 'projects' | 'posts' | 'daily';
 
 export async function getContentBySlug(
   dir: AvailableDirectories,
@@ -45,6 +47,10 @@ export async function getAllContents(
   const contents = files
     .map(file => getProjectMetadata(dir, file))
     .sort((a, b) => {
+      if (Boolean(a.pinned) !== Boolean(b.pinned)) {
+        return a.pinned ? -1 : 1;
+      }
+
       if (new Date(a.publishedAt ?? '') < new Date(b.publishedAt ?? '')) {
         return 1;
       } else {
